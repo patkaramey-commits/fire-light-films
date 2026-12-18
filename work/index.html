@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Work — Fire Light Films</title>
+    <link rel="icon" type="image/webp" href="/assets/logo.webp" />
+
+    <link rel="preload" as="image" href="/assets/portfolio/video/featured-work-maruti-suzuki-ignis.webp" fetchpriority="high" />
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cormorant-garamond-latin-wght-normal.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cormorant-garamond-latin-wght-italic.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/manrope-latin-wght-normal.woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/main.css" />
+    <link rel="stylesheet" href="/work/showcase.css">
+  </head>
+  <body class="work-showcase">
+    <!-- 3-zone fixed editorial navigation -->
+    <a class="skip-content" href="#video">Skip to content</a>
+    <!-- shared-header -->
+    <header class="site-header" id="site-header">
+      <a href="/" class="brand-lockup" aria-label="Fire Light Films Home">
+        <img
+          src="/assets/logo.webp"
+          alt="Fire Light Films logo"
+          class="brand-logo-img"
+          width="38"
+          height="38"
+        />
+        <span class="brand-wordmark">FIRE LIGHT</span>
+      </a>
+
+      <nav class="chapter-nav" aria-label="Primary navigation">
+        <a class="chapter-link" href="/">HOME</a>
+        <a class="chapter-link" href="/about/">ABOUT</a>
+        <a class="chapter-link is-active" aria-current="page" href="/work/">WORK</a>
+        <a class="chapter-link" href="/services/">SERVICES</a>
+        <a class="chapter-link" href="/team/">TEAM</a>
+        <a class="chapter-link" href="/contact/">CONTACT</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="cta-film-btn" id="open-studio-modal" href="/contact/">
+          Start a Film
+        </a>
+        <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+      </div>
+    </header>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" hidden>
+      <a href="/">HOME</a>
+      <a href="/about/">ABOUT</a>
+      <a aria-current="page" href="/work/">WORK</a>
+      <a href="/services/">SERVICES</a>
+      <a href="/team/">TEAM</a>
+      <a href="/contact/">CONTACT</a>
+    </nav>
+    <!-- /shared-header -->
+
+    <main class="showcase" id="video" tabindex="-1" aria-label="Featured films" aria-roledescription="carousel">
+      <div class="backdrops" aria-hidden="true"></div>
+      <div class="timer" aria-hidden="true"></div>
+
+      <section class="spotlight" aria-label="Current film">
+        <div class="copy"></div>
+        <div class="actions">
+          <button class="watch" type="button" aria-haspopup="dialog">
+            Play film <span aria-hidden="true">↘</span>
+          </button>
+          <button class="autoplay" type="button" aria-label="Pause slideshow" title="Pause slideshow">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause-shape" d="M6 4h4v16H6zM14 4h4v16h-4z"/><path class="play-shape" d="M6 3l14 9-14 9z"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <div class="rail" role="group" aria-label="Upcoming films"></div>
+      <div class="transport" role="group" aria-label="Film navigation">
+        <button type="button" class="previous" aria-label="Previous film">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+        </button>
+        <button type="button" class="next" aria-label="Next film">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+        </button>
+        <div class="track" aria-hidden="true"><span></span></div>
+        <div class="number" aria-hidden="true"></div>
+      </div>
+      <span class="announcer" role="status" aria-atomic="true"></span>
+      <noscript><p>Enable JavaScript to browse our films.</p></noscript>
+    </main>
+    <dialog class="screening" aria-labelledby="screening-title">
+      <div class="screening-head">
+        <h2 id="screening-title"></h2>
+        <button class="close-film" type="button" aria-label="Close film" autofocus>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg>
+        </button>
+      </div>
+      <div class="player"></div>
+      <div class="screening-foot player-foot">
+        <span class="credits project-credits"></span>
+        <a class="external" target="_blank" rel="noopener noreferrer"></a>
+      </div>
+    </dialog>
+    <script src="/assets/experience-menu.js"></script>
+    <script src="/scripts/portfolio/projects.js?v=2"></script>
+    <script src="/work/showcase.js"></script>
+  </body>
+</html>
